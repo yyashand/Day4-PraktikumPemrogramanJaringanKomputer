@@ -1,0 +1,14 @@
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\bin\Debug\net6.0-windows\SendingFileServer.exe
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\bin\Debug\net6.0-windows\SendingFileServer.deps.json
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\bin\Debug\net6.0-windows\SendingFileServer.runtimeconfig.json
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\bin\Debug\net6.0-windows\SendingFileServer.dll
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\bin\Debug\net6.0-windows\SendingFileServer.pdb
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\SendingFileServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\SendingFileServer.AssemblyInfoInputs.cache
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\SendingFileServer.AssemblyInfo.cs
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\SendingFileServer.csproj.CoreCompileInputs.cache
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\SendingFileServer.dll
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\refint\SendingFileServer.dll
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\SendingFileServer.pdb
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\SendingFileServer.genruntimeconfig.cache
+D:\Tugas\Semester 5\Pemrograman Jaringan Komputer\SendingFile-UI-Tugas Day 4\SendingFileServer\obj\Debug\net6.0-windows\ref\SendingFileServer.dll
